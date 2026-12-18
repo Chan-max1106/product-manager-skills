@@ -23,6 +23,7 @@ Chan-max1106 fork, branded v8.0. The version jump is intentional.
 - Preserved the original workflow type under metadata for compatibility with Codex skill validation. Added dated source snapshots and per-currency known-cost subtotals.
 
 ### D4 · Distribution
+- Updated walkthroughs, online and offline examples, and test fixtures to use a public whiteboard export scenario.
 - Added a new Chinese v8 README, linked the fork installation and retained the original English and Chinese usage guides.
 - Documented explicit networking, limitations, watch controls, and safe local storage. No automatic publication of customer data or background monitoring.
 

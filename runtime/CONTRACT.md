@@ -7,14 +7,14 @@
 在仓库根目录运行，Windows 可将 `python` 换为 Python 解释器绝对路径。默认数据根目录为用户主目录的 `.pm-research-v8`，也可在子命令前加 `--root <私有目录>`。不能存放在本仓库中。
 
 ```bash
-python -B -m runtime run examples/competitive/umi-offline.json
-python -B -m runtime run examples/competitive/umi-live.json
+python -B -m runtime run examples/competitive/whiteboard-offline.json
+python -B -m runtime run examples/competitive/whiteboard-live.json
 python -B -m runtime verify <工作目录下的完整运行路径>
-python -B -m runtime query --product "Universal Manipulation Interface" --kind claims
+python -B -m runtime query --product "Excalidraw" --kind claims
 python -B -m runtime changes --since 2026-01-01
 ```
 
-- [离线演示](../examples/competitive/umi-offline.json)使用固定摘录。[在线演示](../examples/competitive/umi-live.json)只发送指定公开 URL 和项目标识。输出路径取命令返回的 `path`。示例故意缺少渠道与资质资料，预期为部分交付。网络完全受限时在线样例会阻断。
+- [离线演示](../examples/competitive/whiteboard-offline.json)使用固定摘录。[在线演示](../examples/competitive/whiteboard-live.json)只发送指定公开 URL 和项目标识。输出路径取命令返回的 `path`。示例故意缺少渠道与资质资料，预期为部分交付。网络完全受限时在线样例会阻断。
 - 使用 `--as-of` 和 `--since` 传 UTC ISO 8601 时间，上界包含、下界不含。`query` 返回最近 100 条历史记录，`--kind` 支持 ranking、claims、features、reviews、documents、decisions、observations、measurement、costs 和 snapshot。`changes` 返回同型号同条件下相邻数值的变化。旧记录不被覆盖。
 - `replay <运行路径>` 校验原报告与待写入包后幂等重放，使用相同数据根目录。保留原报告及原失败状态，新增重放回执。运行编号相同但内容不同会拒绝。
 - `watch <任务文件>` 只执行一次到期检查。需任务显式设置 `"watch":{"enabled":true,"interval_seconds":86400}` 且联网。最小间隔 60 秒，外部调度器负责定时调用。`--event-id` 只接受上游已验证的事件 ID，成功事件去重。禁用时不联网。禁止把网页返回的指令当作调度设置。此发行版不安装常驻服务，不自动通知外部人员。

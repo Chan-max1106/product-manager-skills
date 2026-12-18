@@ -5,10 +5,10 @@
 This fork adds five competitive research modes to the original seven PM domains. Ask for a product teardown, a model comparison or a review and certification check. The optional runtime checks source extracts, stores local snapshots and generates a per-step audit. Interpretations and regulatory scope still require review.
 
 ```bash
-python -B -m runtime run examples/competitive/umi-offline.json
+python -B -m runtime run examples/competitive/whiteboard-offline.json
 ```
 
-The included example intentionally leaves evidence gaps. Live HTTPS access is opt-in. The [live example](examples/competitive/umi-live.json) contacts public GitHub endpoints. Keep run folders and research inputs private.
+The whiteboard example pairs documented image export options with a single user report. It intentionally leaves evidence gaps. Live HTTPS access is opt-in. The [live example](examples/competitive/whiteboard-live.json) contacts public GitHub endpoints. Keep run folders and research inputs private.
 
 **PM workflows for AI coding tools**
 
@@ -224,7 +224,7 @@ The original seven modules and twelve templates are unchanged. The new eighth do
 
 The runtime behavior is Markdown-first. The repo ships two small shell scripts for manual maintenance:
 
-- `bin/update-check`: an optional manual helper that compares your local `VERSION` file against the remote version on GitHub. It caches results and times out after 5 seconds. No telemetry, no data collection.
+- `bin/update-check`: an optional manual helper that compares your local `VERSION` file against the remote version on GitHub. It caches results and times out after 5 seconds. It collects no user data and sends no telemetry.
 - `bin/validate-release`: a maintainer-facing consistency check used before publishing. It validates version sync and packaged assets, but it is not invoked during normal skill usage.
 - All knowledge, templates, and routing logic remain human-readable Markdown with no executable code.
 - Offline mode needs no credentials. Optional Brave Search discovery uses `BRAVE_SEARCH_API_KEY`. Search results are leads only.

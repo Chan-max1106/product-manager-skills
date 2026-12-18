@@ -1,0 +1,105 @@
+{
+  "mode": "technical",
+  "decision": "是否值得在图片保存失败时提供复制到剪贴板的选项？",
+  "network": "public_only",
+  "deadline_seconds": 1800,
+  "required": [
+    "reviews"
+  ],
+  "targets": [
+    {
+      "id": "whiteboard",
+      "public_name": "Excalidraw",
+      "model": "Excalidraw Web",
+      "version": "69172518099dde53f96febec45971759576f4c3a",
+      "market": "Web",
+      "sources": [
+        {
+          "id": "guide",
+          "family": "official",
+          "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/69172518099dde53f96febec45971759576f4c3a/README.md",
+          "locator": "README L49"
+        },
+        {
+          "id": "thread",
+          "family": "reviews",
+          "url": "https://api.github.com/repos/excalidraw/excalidraw/issues/11370",
+          "locator": "2026-05-21, opening post"
+        }
+      ],
+      "claims": [
+        {
+          "id": "demo",
+          "source": "guide",
+          "grade": "B",
+          "quote": "Export to PNG, SVG and clipboard",
+          "locator": "README L49",
+          "reviewed": true,
+          "variant": "Excalidraw Web"
+        },
+        {
+          "id": "failure",
+          "source": "thread",
+          "grade": "C",
+          "quote": "for me the export/download to PNG and SVG is both broken",
+          "locator": "2026-05-21, opening post",
+          "reviewed": true,
+          "variant": "Excalidraw Web"
+        }
+      ],
+      "features": [
+        {
+          "id": "export",
+          "refs": [
+            "demo",
+            "failure"
+          ],
+          "task": "分享一张白板图片",
+          "module": "图片导出",
+          "action": "选择 PNG 或 SVG 并尝试保存",
+          "rule": "区分已提供的导出选项与实际保存结果",
+          "entry": "白板导出菜单",
+          "result": "项目说明列出图片和剪贴板导出选项",
+          "actor": "白板编辑者",
+          "baseline": "保存失败后的任务完成率待测",
+          "mechanism": "在保存失败时提示复制图片，可能减少用户重新编辑的次数",
+          "metric": "保存失败后成功分享图片的任务占比",
+          "side_effect": "部分浏览器可能需要剪贴板权限",
+          "alternative": "允许用户重试下载",
+          "test": "按浏览器比较仅重试与同时提供复制选项时的任务完成率",
+          "stop": "完成率未提高或额外授权导致更多用户放弃"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "ref": "failure",
+          "event": "issue11370",
+          "platform": "GitHub",
+          "bucket": "valid",
+          "topics": {
+            "图片导出": "negative"
+          }
+        }
+      ],
+      "sampling": "定向选取 2026 年一条公开反馈。反馈未确认具体版本，仅用于提出验证问题，不能推断当前版本表现或总体口碑。",
+      "decisions": [
+        {
+          "action": "差异化",
+          "feature": "export",
+          "refs": [
+            "demo",
+            "failure"
+          ],
+          "why": "验证备用导出方式能否减少用户重复操作",
+          "counter": "单个历史个案无法代表不同浏览器和当前版本",
+          "cost": "浏览器兼容测试和权限提示设计",
+          "test": "在不同浏览器中比较重试下载与提供复制选项",
+          "acceptance": "原图保留，用户可选择重试或复制，任务完成率提高",
+          "stop": "使用者未受益或权限提示引起额外困扰"
+        }
+      ],
+      "public_repo": "excalidraw/excalidraw"
+    }
+  ]
+}

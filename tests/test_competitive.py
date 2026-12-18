@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def sample():
-    return json.loads((ROOT / "examples/competitive/umi-offline.json").read_text(encoding="utf-8"))
+    return json.loads((ROOT / "examples/competitive/whiteboard-offline.json").read_text(encoding="utf-8"))
 
 
 def copied_source(t, n, family, text, grade="C"):
@@ -79,7 +79,7 @@ class Intelligence(unittest.TestCase):
             refs=["demo"],
             use="医疗级",
             relationship="间接",
-            task="采集",
+            task="导出图片",
             buyer="医院",
             available="否",
             replacement="无法替换",
@@ -91,8 +91,8 @@ class Intelligence(unittest.TestCase):
 
     def test_A04_no_inferred_recovery(self):
         out = inspect(self.t)
-        self.assertFalse(out["features"]["map"]["recovery"])
-        self.assertTrue(out["features"]["map"]["path"])
+        self.assertFalse(out["features"]["export"]["recovery"])
+        self.assertTrue(out["features"]["export"]["path"])
 
     def test_A05_sample_conservation(self):
         t = self.t
@@ -126,12 +126,12 @@ class Intelligence(unittest.TestCase):
                 self.t["reviews"][0],
                 ref="update",
                 id="more",
-                topics={"建图": "positive", "重量": "unknown"},
+                topics={"图片导出": "positive", "重量": "unknown"},
             )
         )
         stats = inspect(self.t)["reviews"]
         self.assertEqual(stats["valid"], 1)
-        self.assertEqual(stats["themes"]["建图"]["moods"], {"mixed": 1})
+        self.assertEqual(stats["themes"]["图片导出"]["moods"], {"mixed": 1})
         self.assertEqual(stats["themes"]["重量"]["classified"], 0)
 
     def test_A06_blocked_is_not_empty(self):
@@ -223,7 +223,7 @@ class Intelligence(unittest.TestCase):
     def test_A11_reject_fabricated_number_and_edit(self):
         self.t["claims"][0]["quote"] = "fabricated 1024"
         _, folder, m = self.render()
-        self.assertIn("demo", m["snapshot"]["results"]["umi"]["rejected"])
+        self.assertIn("demo", m["snapshot"]["results"]["whiteboard"]["rejected"])
         self.assertNotIn("1024", (folder / "report.md").read_text(encoding="utf-8"))
         (folder / "report.md").write_text("altered")
         with self.assertRaises(ValueError):
@@ -303,7 +303,7 @@ class Intelligence(unittest.TestCase):
                 ref="metric",
             )
         ]
-        copied_source(t, "reg", "registry", "Test UMI research R-1 Active", "A")
+        copied_source(t, "reg", "registry", "Test Excalidraw Web R-1 Active", "A")
         t["documents"] = [
             dict(
                 ref="reg",
@@ -351,13 +351,13 @@ class Intelligence(unittest.TestCase):
         with self.assertRaises(ValueError):
             a.validate(self.r)
 
-    def test_A20_umi_and_reordered_replay(self):
+    def test_A20_whiteboard_and_reordered_replay(self):
         self.render()
         self.t["claims"].reverse()
         out, folder, m = self.render()
         self.assertEqual(out["status"], "DONE_WITH_CONCERNS")
         self.assertEqual(len(m["snapshot"]["steps"]), 12)
-        self.assertEqual(m["snapshot"]["results"]["umi"]["reviews"]["valid"], 1)
+        self.assertEqual(m["snapshot"]["results"]["whiteboard"]["reviews"]["valid"], 1)
         self.assertIn("仅代表本次样本", (folder / "report.md").read_text(encoding="utf8"))
 
     def test_same_review_two_models(self):

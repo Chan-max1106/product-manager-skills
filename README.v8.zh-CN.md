@@ -2,7 +2,7 @@
 
 **竞争情报与产品深度拆解版** · [Chan-max1106 的仓库](https://github.com/Chan-max1106/product-manager-skills) · 发布标识 `8.0.0`
 
-当客户问“别家的设备能现场发现无效数据，我们能不能也做”时，先找出对方究竟展示了什么、操作员能省下哪一步、失败如何恢复。把查到的材料、仍需实测的部分和建议的第一版分开交给团队。
+当团队考虑为在线白板增加备用导出方式时，先确认竞品支持哪些格式、用户在哪一步遇到了问题，以及替代操作能否帮助用户保存作品。分别列出公开证据、待验证的问题与第一版建议。
 
 **从这里开始**　[原有工作流](README.zh-CN.md) · [新增工作流](knowledge/competitive-intelligence.md) · [18 份模板](templates/competitive/fieldbook.md) · [数据字段与命令](runtime/CONTRACT.md) · [变更记录](CHANGELOG.md)
 
@@ -13,8 +13,8 @@
 ```text
 使用 $product-manager-skills 做单品深度拆解。
 研究对象为 [厂商、型号、地区、公开链接]。
-决策问题是采集结束前要不要提示用户补采。
-请从开箱、标定、采集到导出首条合格数据走查一遍。
+决策问题是图片保存失败后，是否应提供复制到剪贴板的选项。
+请从打开白板、编辑图形、选择格式到保存图片走查一遍。
 查中英文公开资料和使用反馈，区分原厂声明、用户报告和实测。
 核验对应型号的认证，给出用户价值、方案代价、验证与放弃条件。
 使用 v8 执行组件记录证据与覆盖，在 30 分钟内交付 Markdown。
@@ -25,7 +25,7 @@
 | 是否值得跟踪 | quick | 把这三款产品按用途、影响力、替代关系分别分级，列出 T1 的证据。 |
 | 一款产品如何工作 | single_deep | 从用户拿到设备开始，拆解每个关键动作与失败恢复。 |
 | 谁更适合采购 | compare | 对照标准版和专业版，分开看固件、套餐和实测条件，附两边的证据。 |
-| 技术路线及代价 | technical | 专项研究标定流程和传感器配置，列出未知料号、已知成本小计和实测计划。 |
+| 技术路线及代价 | technical | 专项研究导出流程与浏览器兼容性，列出实现约束、成本和实测计划。 |
 | 是否纳入下一版 | strategy | 结合使用评价和采购门槛，给出追平、超越、差异化、跟进或放弃的依据。 |
 
 普通公司调研、原有竞品矩阵、PRD、路线图、SaaS 诊断、增长、职业辅导和 PM Sprint 保持原入口。升级前的七个知识文件和十二个通用模板原样保留。新内容在独立目录按需读取，日常产品工作不要求运行 Python。
@@ -42,7 +42,7 @@
 
 **DONE** 表示本轮预设检查通过。**DONE_WITH_CONCERNS** 表示只有部分结论可用。**NEEDS_CONTEXT** 要求补充型号或市场。**BLOCKED** 表示没有足够依据或无法安全交付。执行有记录不等于内容得到证实。始终复查证据适用范围。
 
-以 UMI 为例，[原项目演示](https://github.com/real-stanford/universal_manipulation_interface/blob/d095ba9590df789df5189eea5ee7e431689038a6/README.md#L47-L76)给出特定示例数据的可用比例，[公开问题 #66](https://github.com/real-stanford/universal_manipulation_interface/issues/66)描述一次自采数据处理失败。两者都不能推算总体故障率。更有用的行动是单独验证“离场前检查结果”能节省多少返工，是否值得增加等待时间。随仓库提供的两个演示故意保留缺项，预期会提示证据不足。
+以 Excalidraw 为例，[项目说明](https://github.com/excalidraw/excalidraw/blob/69172518099dde53f96febec45971759576f4c3a/README.md#L49)列出 PNG、SVG 和剪贴板导出选项。[公开反馈 #11370](https://github.com/excalidraw/excalidraw/issues/11370)记录了一位用户尝试保存图片时遇到的问题。单条反馈无法说明总体失败率，也不能证明问题仍然存在。可以在不同浏览器中复现保存流程，再比较提供备用选项前后的任务完成率。
 
 ## 3. 安装与运行
 
@@ -60,15 +60,15 @@ Codex 用户可让 `$skill-installer` 将该仓库根目录安装为 `product-ma
 在包含 SKILL.md 的目录中使用 Python 3.10 或更新版本，运行组件只依赖标准库。Windows 若 `python` 指向商店别名，可改用实际解释器的完整路径。下列两种演示可任选。
 
 ```bash
-python -B -m runtime run examples/competitive/umi-offline.json
-python -B -m runtime run examples/competitive/umi-live.json
+python -B -m runtime run examples/competitive/whiteboard-offline.json
+python -B -m runtime run examples/competitive/whiteboard-live.json
 ```
 
-第一条使用预置的脱敏短摘。第二条从公开 UMI 仓库核对 README 和问题原文，并检索 Issues 与 Releases。宿主或网络不允许访问时会单列缺口。实际执行结果里的 `path` 指向本次私有目录。用该路径替换下方占位符。
+第一条使用预置的公开短摘。第二条从Excalidraw 公开仓库核对 README 和问题原文，并检索 Issues 与 Releases。宿主或网络不允许访问时会单列缺口。实际执行结果里的 `path` 指向本次私有目录。用该路径替换下方占位符。
 
 ```bash
 python -B -m runtime verify "<path>"
-python -B -m runtime query --product "Universal Manipulation Interface" --kind claims
+python -B -m runtime query --product "Excalidraw" --kind claims
 python -B -m runtime changes --since 2026-01-01
 ```
 
