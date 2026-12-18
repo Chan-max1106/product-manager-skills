@@ -12,3 +12,12 @@
 .env
 .envrc
 skill.zip
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+runs/
+.private/
+.pending/
+*.local.json
+*.local.jsonl

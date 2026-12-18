@@ -52,6 +52,7 @@ Which area is this mostly about?
 - Growth & PLG
 - Career & Leadership
 - AI Product Craft
+- Competitive Intelligence & Product Teardown
 
 ## Notes
 

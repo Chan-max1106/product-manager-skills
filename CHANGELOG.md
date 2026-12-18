@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [8.0.0] - 2026-12-18
+
+Chan-max1106 fork, branded v8.0. The version jump is intentional.
+
+### D1 · Additive routing
+- Added a dedicated competitive intelligence route, five modes and T01–T18 deliverables.
+- Retained the seven original modules, twelve templates, PM Sprint and coaching behavior.
+- Pointed manual fork updates and package metadata to this repository. Keep original attribution and license.
+
 ## [0.5.4] - 2026-04-12
 
 ### Added

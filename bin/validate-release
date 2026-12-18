@@ -76,4 +76,9 @@ grep -q '## Install Surface' .github/ISSUE_TEMPLATE/workflow-gap.md || fail "Wor
 grep -q '## Version / Distribution' .github/ISSUE_TEMPLATE/workflow-gap.md || fail "Workflow gap issue template should collect version/distribution details"
 pass "Issue template collects cross-platform reproduction details"
 
+for asset in runtime/__main__.py knowledge/competitive-intelligence.md templates/competitive/fieldbook.md README.v8.zh-CN.md; do
+  [ -f "$asset" ] || fail "Missing v8 asset: $asset"
+done
+grep -q '"runtime/"' package.json || fail "Missing v8 runtime in package files"
+grep -q 'Competitive Intelligence' SKILL.md || fail "Missing v8 route"
 echo "All release checks passed."

@@ -9,7 +9,7 @@ SKILL_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 LOCAL="$(cat "$SKILL_DIR/VERSION" 2>/dev/null | tr -d '[:space:]' || echo "unknown")"
 
 CACHE_DIR="${HOME}/.product-manager-skills"
-CACHE_FILE="$CACHE_DIR/last-update-check"
+CACHE_FILE="$CACHE_DIR/last-update-check-v8"
 mkdir -p "$CACHE_DIR"
 
 now=$(date +%s)
@@ -32,7 +32,7 @@ fi
 
 # Fetch remote version (5s timeout, fail silently)
 REMOTE="$(curl -sf --max-time 5 \
-  "https://raw.githubusercontent.com/Digidai/product-manager-skills/main/VERSION" \
+  "https://raw.githubusercontent.com/Chan-max1106/product-manager-skills/main/VERSION" \
   2>/dev/null | tr -d '[:space:]' || true)"
 
 # Validate: must look like a version number

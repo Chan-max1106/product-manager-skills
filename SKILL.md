@@ -1,6 +1,6 @@
 ---
 name: product-manager-skills
-description: PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career transitions, pressure-tests AI product decisions, and designs PLG growth strategies. Seven knowledge domains, 12 templates, 40+ frameworks, and an opinionated interaction style that labels assumptions and names tradeoffs.
+description: PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career transitions, pressure-tests AI product decisions, and designs PLG growth strategies. Seven original domains and optional competitor teardowns (竞品拆解、竞品梯队、全网评价、用户价值、认证核验、行业库), 12 original templates, 40+ frameworks, and an opinionated interaction style that labels assumptions and names tradeoffs.
 type: workflow
 ---
 
@@ -11,8 +11,8 @@ type: workflow
 Do not execute local helper scripts automatically.
 
 If the user explicitly asks whether a newer version exists, or asks how to update the skill, give manual update options:
-1. **Claude Code / OpenClaw:** `clawhub update product-manager-skills`
-2. **Codex / Cursor / Windsurf:** `npx skills update Digidai/product-manager-skills`
+1. **v8 fork:** use the same installation path and `Chan-max1106/product-manager-skills` as the source. Do not overwrite local edits.
+2. **Original upstream only:** `clawhub update product-manager-skills` or `npx skills update Digidai/product-manager-skills` targets the original distribution, which does not include this extension.
 3. **Git clone:** `git -C <your-local-product-manager-skills-clone> pull`
 
 If the host exposes a reviewed local helper like `bin/update-check`, the user may choose to run it manually. Do not instruct the agent to run it silently at session start.
@@ -147,6 +147,14 @@ When the user makes a request, follow this sequence:
 ## Routing Table
 
 Match user intent to a framework and knowledge module.
+
+### Competitive Intelligence & Product Teardown · optional v8 extension
+
+| User Intent | Framework | Load |
+|---|---|---|
+| Competitor teardown, 竞品深拆, comparison with sources, 竞品梯队, review mining, competitive certification checks, industry changes | Five research modes and S01–S12 | `knowledge/competitive-intelligence.md` |
+
+Keep ordinary company research, lightweight positioning and the original competitive matrix on Strategy & Positioning. Use the extension when the user requests evidence collection, a teardown, review sampling, model-level comparison or tracking. For those tasks read the module before collecting data. Never guess facts, model matches, approvals, measured values, user reviews or citations in best-guess mode. Run the optional local component only for an explicitly requested research task with appropriate permissions, never on startup. If unavailable use the Markdown procedure and disclose limits.
 
 ### Discovery & Research
 
@@ -285,6 +293,8 @@ When producing a deliverable artifact, load the matching template and fill it wi
 | Lean UX Canvas | `templates/lean-ux-canvas.md` | Structuring hypotheses and experiments |
 
 ---
+
+For the optional intelligence workflow, select the matching T01–T18 sections in `templates/competitive/fieldbook.md`. The original one-page template remains available.
 
 ## Quality Gates
 
