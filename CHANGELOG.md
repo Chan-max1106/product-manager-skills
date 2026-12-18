@@ -17,6 +17,11 @@ Chan-max1106 fork, branded v8.0. The version jump is intentional.
 - Added process deadlines, checkpoint reports, replay and independent file verification.
 - Fixed inconsistent dictionary order on replay of previous snapshot metadata. Scoped GitHub issue discovery to the specified public repository.
 
+### D4 · Verification and regression fixes
+- Added offline tests covering A01–A20 and regression cases for review updates, cross-model duplicates and BOM omissions.
+- Refused partial credential identifiers and mismatched units, kept conflicting measurements out of comparisons and tightened T1 and parity requirements.
+- Preserved the original workflow type under metadata for compatibility with Codex skill validation. Added dated source snapshots and per-currency known-cost subtotals.
+
 ## [0.5.4] - 2026-04-12
 
 ### Added

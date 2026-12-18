@@ -1,7 +1,8 @@
 ---
 name: product-manager-skills
 description: PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career transitions, pressure-tests AI product decisions, and designs PLG growth strategies. Seven original domains and optional competitor teardowns (竞品拆解、竞品梯队、全网评价、用户价值、认证核验、行业库), 12 original templates, 40+ frameworks, and an opinionated interaction style that labels assumptions and names tradeoffs.
-type: workflow
+metadata:
+  type: workflow
 ---
 
 # Product Manager Skills
