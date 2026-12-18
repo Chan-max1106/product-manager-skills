@@ -29,7 +29,7 @@ A 为原始实测或匹配的监管记录，B 为原厂披露，C 为公开用�
 
 - 中国按[发证机构查询规则](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_7d84243510424268ac3b742debb81084.html)与[药监局数据说明](https://datasearch.nmpa.gov.cn/datasearch/search-help.html)核对对应目录。
 - 欧盟参考[CE 官方说明](https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm)，看适用规则和声明，不能一概视为第三方发证。
-- 美国参考[FDA 注册与列名说明](undefined)，机构登记与具体上市路径不同。
+- 美国参考[FDA 注册与列名说明](https://www.fda.gov/medical-devices/medical-device-establishment-registration-device-registration-and-listing/medical-device-establishment-registration-important-reminders-about-registration-and-listing)，机构登记与具体上市路径不同。
 
 ## 从发现到行动
 

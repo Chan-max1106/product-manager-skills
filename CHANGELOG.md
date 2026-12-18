@@ -12,6 +12,11 @@ Chan-max1106 fork, branded v8.0. The version jump is intentional.
 - Retained the seven original modules, twelve templates, PM Sprint and coaching behavior.
 - Pointed manual fork updates and package metadata to this repository. Keep original attribution and license.
 
+### D2–D3 · Evidence runtime
+- Added explicitly invoked standard-library Python adapters, private SQLite snapshots, scheduled ticks, structured review aggregation and scope-aware evidence checks.
+- Added process deadlines, checkpoint reports, replay and independent file verification.
+- Fixed inconsistent dictionary order on replay of previous snapshot metadata. Scoped GitHub issue discovery to the specified public repository.
+
 ## [0.5.4] - 2026-04-12
 
 ### Added
