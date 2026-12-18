@@ -1,12 +1,22 @@
-# Product Manager Skills
+# Product Manager Skills · v8.0
 
-**Not a template pack. A PM operator for AI coding tools.**
+**[新版中文使用手册](README.v8.zh-CN.md)** · [Competitive intelligence](knowledge/competitive-intelligence.md) · [Optional Python runtime](runtime/CONTRACT.md) · [Release notes](CHANGELOG.md)
+
+This fork adds five competitive research modes to the original seven PM domains. Ask for a product teardown, a model comparison or a review and certification check. The optional runtime checks source extracts, stores local snapshots and generates a per-step audit. Interpretations and regulatory scope still require review.
+
+```bash
+python -B -m runtime run examples/competitive/umi-offline.json
+```
+
+The included example intentionally leaves evidence gaps. Live HTTPS access is opt-in. The [live example](examples/competitive/umi-live.json) contacts public GitHub endpoints. Keep run folders and research inputs private.
+
+**PM workflows for AI coding tools**
 
 Turn Claude Code, Codex, Cursor, or Windsurf into a product manager that can critique PRDs, diagnose SaaS metrics, plan roadmaps, run discovery, and coach career moves.
 
-[![Release](https://img.shields.io/github/v/release/Digidai/product-manager-skills)](https://github.com/Digidai/product-manager-skills/releases)
+[![Version](https://img.shields.io/badge/version-8.0.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green)](LICENSE)
-[![Security](https://img.shields.io/badge/security-pure%20markdown%20%2B%20optional%20update%20check-brightgreen)](https://github.com/Digidai/product-manager-skills)
+[Evidence and access rules](knowledge/competitive/method.md)
 [![Works With](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Windsurf-blue)](#install-in-60-seconds)
 
 > Human-readable Markdown you can inspect line by line. Optional helper scripts for manual maintenance, zero automatic runtime execution.
@@ -36,16 +46,16 @@ Worked examples: [Growth & PLG readiness](examples/growth-plg-readiness.md), [Gr
 
 ## Install In 60 Seconds
 
-### Claude Code / OpenClaw
+### Original upstream only · Claude Code / OpenClaw
 
 ```bash
 clawhub install product-manager-skills
 ```
 
-### Codex / Cursor / Windsurf / GitHub-based skill loaders
+### v8.0 fork · Codex / Cursor / Windsurf / GitHub-based skill loaders
 
 ```bash
-npx skills add Digidai/product-manager-skills
+npx skills add Chan-max1106/product-manager-skills
 ```
 
 Then paste one of these:
@@ -184,8 +194,8 @@ Most PM work is recurring. This skill is strongest when you reuse it weekly:
 
 | Environment | Install |
 |---|---|
-| Claude Code / OpenClaw | `clawhub install product-manager-skills` |
-| Codex / Cursor / Windsurf / GitHub-based skill loaders | `npx skills add Digidai/product-manager-skills` |
+| Claude Code / OpenClaw (upstream only) | `clawhub install product-manager-skills` |
+| Codex / Cursor / Windsurf / GitHub-based skill loaders | `npx skills add Chan-max1106/product-manager-skills` |
 | Claude Projects | Upload `SKILL.md`, `knowledge/`, and `templates/` |
 | Any LLM with local file loading | Point the system prompt at `SKILL.md` and keep sibling folders intact |
 
@@ -208,7 +218,7 @@ README.md
 LICENSE
 ```
 
-Current footprint stays small: 7 knowledge modules, 12 templates, 8 worked examples, and 2 small shell scripts.
+The original seven modules and twelve templates are unchanged. The new eighth domain adds [18 worksheets](templates/competitive/fieldbook.md), two runnable samples and the optional `runtime/` directory.
 
 ## Trust And Security
 
@@ -217,7 +227,7 @@ The runtime behavior is Markdown-first. The repo ships two small shell scripts f
 - `bin/update-check`: an optional manual helper that compares your local `VERSION` file against the remote version on GitHub. It caches results and times out after 5 seconds. No telemetry, no data collection.
 - `bin/validate-release`: a maintainer-facing consistency check used before publishing. It validates version sync and packaged assets, but it is not invoked during normal skill usage.
 - All knowledge, templates, and routing logic remain human-readable Markdown with no executable code.
-- No environment variables or credentials required.
+- Offline mode needs no credentials. Optional Brave Search discovery uses `BRAVE_SEARCH_API_KEY`. Search results are leads only.
 - No privilege escalation.
 - The skill itself does not auto-run these scripts during normal usage.
 
@@ -245,4 +255,4 @@ The runtime behavior is Markdown-first. The repo ships two small shell scripts f
 
 [CC BY-NC-SA 4.0](LICENSE)
 
-Built by [Gene Dai](https://genedai.me/). Distilled from real product work, not textbook summaries.
+Original work by [Gene Dai](https://genedai.me/). [Upstream v0.5.4](https://github.com/Digidai/product-manager-skills) extended in the Chan-max1106 fork. See the license before commercial use.

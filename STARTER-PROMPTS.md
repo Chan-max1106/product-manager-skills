@@ -1,5 +1,11 @@
 # Starter Prompts
 
+## v8 · Competitive intelligence
+
+- Compare these two hardware variants by the same task. Verify each source and show unresolved claims for each model.
+- 使用竞品拆解模式研究指定型号，提取功能与用户价值，逐项核对全网评价、认证和采购证据。请附执行覆盖表。
+- [示例与运行说明](README.v8.zh-CN.md)
+
 Paste any of these directly after installation. Use English or Chinese. The skill should respond in your language.
 
 ## First-Run Prompts

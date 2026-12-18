@@ -1,6 +1,8 @@
-# Product Manager Skills 中文说明
+# Product Manager Skills 中文说明 · v8.0
 
-**这不是模板包，而是一个给 AI 编码工具安装的 PM 大脑。**
+**[打开 v8.0 新版 README](README.v8.zh-CN.md)** · [竞品研究工作流](knowledge/competitive-intelligence.md) · [执行组件](runtime/CONTRACT.md) · [版本记录](CHANGELOG.md)
+
+在原有七个领域之外，新增竞品分级、功能拆解、用户价值、评价分析、资质核验、行业库及逐步检查。执行组件按需调用，运行结果保存在私有目录。
 
 它会把 Claude Code、Codex、Cursor、Windsurf 这类工具，变成一个能写 PRD、诊断 SaaS 指标、做路线图取舍、做用户研究框架化思考、以及辅导 PM 晋升的产品经理搭档。
 
@@ -15,16 +17,16 @@
 
 ## 60 秒安装
 
-### Claude Code / OpenClaw
+### 原作者发行版 · Claude Code / OpenClaw
 
 ```bash
 clawhub install product-manager-skills
 ```
 
-### Codex / Cursor / Windsurf / 基于 GitHub 的 skill loader
+### 本仓库 8.0 版 · Codex / Cursor / Windsurf / 基于 GitHub 的 skill loader
 
 ```bash
-npx skills add Digidai/product-manager-skills
+npx skills add Chan-max1106/product-manager-skills
 ```
 
 安装后可以直接粘贴这些 prompt：
@@ -50,8 +52,8 @@ npx skills add Digidai/product-manager-skills
 
 ## 这个项目包含什么
 
-- 7 个知识域：发现研究、战略定位、交付执行、财务指标、增长与 PLG、职业发展、AI 产品
-- 12 个模板：PRD、User Story、Problem Statement、Roadmap、Competitive Analysis 等
+- 原有 7 个知识域：发现研究、战略定位、交付执行、财务指标、增长与 PLG、职业发展、AI 产品
+- 原有 12 个模板：PRD、User Story、Problem Statement、Roadmap、Competitive Analysis 等
 - 40+ 个框架：JTBD、Geoffrey Moore、PRFAQ、OST、RICE、Kano、PLG Readiness、Viral Loop 等
 - 32 个 SaaS 指标：带公式、阶段基准值、红旗等级
 - 一套统一质量门槛：要求标注假设、量化结果、说明取舍、识别反模式
@@ -96,7 +98,7 @@ npx skills add Digidai/product-manager-skills
 - `bin/update-check`：可选的手动更新辅助脚本。它会把本地 `VERSION` 和 GitHub 上的远端版本做比对，带超时和缓存，不上传业务数据。
 - `bin/validate-release`：维护者发布前使用的一致性校验脚本，用来检查版本号、打包内容和文档同步情况。正常使用技能时不会运行它。
 - knowledge、templates、路由逻辑仍然都是可审查的 Markdown
-- 不需要密钥
+- 离线组件不需要密钥。可选的 Brave Search 检索需要独立的 API 密钥。
 - 没有提权
 - 技能本身不会在正常使用过程中自动执行这些脚本
 

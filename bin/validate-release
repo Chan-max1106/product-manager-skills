@@ -42,7 +42,7 @@ PACKAGE_FILES="$(
     }
   ' package.json
 )"
-for shipped in SKILL.md VERSION bin/ knowledge/ templates/ examples/ STARTER-PROMPTS.md ETHOS.md CHANGELOG.md CONTRIBUTING.md README.zh-CN.md README.md LICENSE; do
+for shipped in SKILL.md VERSION runtime/ README.v8.zh-CN.md bin/ knowledge/ templates/ examples/ STARTER-PROMPTS.md ETHOS.md CHANGELOG.md CONTRIBUTING.md README.zh-CN.md README.md LICENSE; do
   echo "$PACKAGE_FILES" | grep -qx "$shipped" || fail "package.json files is missing $shipped"
 done
 pass "package.json files covers required shipped assets"
