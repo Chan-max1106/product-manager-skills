@@ -2,6 +2,8 @@
 
 **[新版中文使用手册](README.v8.zh-CN.md)** · [Competitive intelligence](knowledge/competitive-intelligence.md) · [Optional Python runtime](runtime/CONTRACT.md) · [Release notes](CHANGELOG.md)
 
+[Optional research learning module · 0.1.0](pm-research-learning/README.md) adds local, project-scoped reviews and reusable methods. Install this companion skill separately.
+
 This fork adds five competitive research modes to the original seven PM domains. Ask for a product teardown, a model comparison or a review and certification check. The optional runtime checks source extracts, stores local snapshots and generates a per-step audit. Interpretations and regulatory scope still require review.
 
 ```bash

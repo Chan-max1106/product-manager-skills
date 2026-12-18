@@ -2,6 +2,8 @@
 
 **竞争情报与产品深度拆解版** · [Chan-max1106 的仓库](https://github.com/Chan-max1106/product-manager-skills) · 发布标识 `8.0.0`
 
+[持续学习扩展 0.1.0](pm-research-learning/README.md) 支持按项目复盘、审核和复用调研经验，可独立安装。
+
 当团队考虑为在线白板增加备用导出方式时，先确认竞品支持哪些格式、用户在哪一步遇到了问题，以及替代操作能否帮助用户保存作品。分别列出公开证据、待验证的问题与第一版建议。
 
 **从这里开始**　[原有工作流](README.zh-CN.md) · [新增工作流](knowledge/competitive-intelligence.md) · [18 份模板](templates/competitive/fieldbook.md) · [数据字段与命令](runtime/CONTRACT.md) · [变更记录](CHANGELOG.md)

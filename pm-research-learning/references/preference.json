@@ -1,0 +1,14 @@
+{
+  "kind": "preference",
+  "domains": [
+    "general"
+  ],
+  "text": "优先展示决策摘要。",
+  "tags": [],
+  "exclude": [
+    "仅价格"
+  ],
+  "boundary": "仅限示例项目，需用户复核。",
+  "reference": "synthetic-demo",
+  "confirmed": false
+}

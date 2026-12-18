@@ -1,0 +1,15 @@
+{
+  "kind": "method",
+  "domains": [
+    "app"
+  ],
+  "text": "对比应用导出后文件能否在接收端打开。",
+  "tags": [
+    "导出"
+  ],
+  "exclude": [
+    "仅价格"
+  ],
+  "boundary": "仅限示例项目，需用户复核。",
+  "reference": "synthetic-demo"
+}

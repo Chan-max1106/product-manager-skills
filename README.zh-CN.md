@@ -2,6 +2,8 @@
 
 **[打开 v8.0 新版 README](README.v8.zh-CN.md)** · [竞品研究工作流](knowledge/competitive-intelligence.md) · [执行组件](runtime/CONTRACT.md) · [版本记录](CHANGELOG.md)
 
+[持续学习扩展 0.1.0](pm-research-learning/README.md) 支持按项目复盘、审核和复用调研经验，可独立安装。
+
 在原有七个领域之外，新增竞品分级、功能拆解、用户价值、评价分析、资质核验、行业库及逐步检查。执行组件按需调用，运行结果保存在私有目录。
 
 它会把 Claude Code、Codex、Cursor、Windsurf 这类工具，变成一个能写 PRD、诊断 SaaS 指标、做路线图取舍、做用户研究框架化思考、以及辅导 PM 晋升的产品经理搭档。

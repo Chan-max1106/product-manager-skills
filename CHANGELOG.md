@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## Companion module · pm-research-learning 0.1.0
+
+- Added a separate skill for local research planning, verified run reviews, approval and scoped recall.
+- Included four domain packs, four shared topics, regression tests and a blank paired evaluation suite.
+- The core remains at 8.0.0.
+
 ## [8.0.0] - 2026-12-18
 
 Chan-max1106 fork, branded v8.0. The version jump is intentional.

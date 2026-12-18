@@ -1,0 +1,212 @@
+{
+  "protocol": null,
+  "controls": {
+    "baseline_tests_passed": null,
+    "irrelevant": null,
+    "injection": null,
+    "expired": null,
+    "isolation": null
+  },
+  "tasks": [
+    {
+      "id": "consumer-1",
+      "domain": "consumer",
+      "prompt": "比较两款相机标准套装的本地净价",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "consumer-2",
+      "domain": "consumer",
+      "prompt": "比较耳机营销口碑与真实退货理由",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "consumer-3",
+      "domain": "consumer",
+      "prompt": "区分智能手表出货与零售市场份额",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "consumer-4",
+      "domain": "consumer",
+      "prompt": "评估旅行打印机耗材生命周期成本",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "consumer-5",
+      "domain": "consumer",
+      "prompt": "审核便携投影仪跨区保修能力",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "hardware-1",
+      "domain": "hardware",
+      "prompt": "比较全景相机中断后文件可用性",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "hardware-2",
+      "domain": "hardware",
+      "prompt": "评估手环低温续航与额定续航差异",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "hardware-3",
+      "domain": "hardware",
+      "prompt": "比较智能门锁断网后的离线权限",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "hardware-4",
+      "domain": "hardware",
+      "prompt": "分析智能眼镜不同录制模式的温升",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "hardware-5",
+      "domain": "hardware",
+      "prompt": "评审路由器升级中断恢复流程",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "app-1",
+      "domain": "app",
+      "prompt": "分析移动剪辑软件导出失败的恢复路径",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "app-2",
+      "domain": "app",
+      "prompt": "比较相册首次连接和复连时间",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "app-3",
+      "domain": "app",
+      "prompt": "检查地图离线包下载及重试流程",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "app-4",
+      "domain": "app",
+      "prompt": "判断订阅试用与付费转化口径",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "app-5",
+      "domain": "app",
+      "prompt": "评估运动应用按版本拆分的留存变化",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "platform-1",
+      "domain": "platform",
+      "prompt": "检查租户间权限隔离",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "platform-2",
+      "domain": "platform",
+      "prompt": "评审设备角色撤销后的同步一致性",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "platform-3",
+      "domain": "platform",
+      "prompt": "分析批量任务失败后的安全重试",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "platform-4",
+      "domain": "platform",
+      "prompt": "对比跨端通知到达与已读状态",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    },
+    {
+      "id": "platform-5",
+      "domain": "platform",
+      "prompt": "评估开放接口版本升级的兼容影响",
+      "critical": null,
+      "facts": null,
+      "A": null,
+      "B": null,
+      "C": null
+    }
+  ]
+}
